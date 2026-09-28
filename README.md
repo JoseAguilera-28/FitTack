@@ -1,9 +1,3 @@
-# ACTIVIDAD EVALUABLE. Bases de datos no relacionales.
-
-**RA 7.** Gestiona la información almacenada en bases de datos no relacionales, evaluando y utilizando las posibilidades que proporciona el sistema gestor.
-
----
-
 ## 1. Contexto del Proyecto
 
 Estás trabajando en el diseño de FitTrack, una aplicación web moderna para entrenadores personales.
